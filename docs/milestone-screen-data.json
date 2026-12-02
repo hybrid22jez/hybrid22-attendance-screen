@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-03",
   "majorMilestones": [
     {
       "name": "Laura M.",
@@ -78,6 +78,15 @@
       "major": false
     },
     {
+      "name": "Ashlee F.",
+      "totalVisits": 97,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/30075766.png?t=1787186030226",
+      "nextMilestone": 100,
+      "classesToGo": 3,
+      "badgeName": "Built Different",
+      "major": true
+    },
+    {
       "name": "Niamh M.",
       "totalVisits": 97,
       "photoUrl": null,
@@ -85,6 +94,15 @@
       "classesToGo": 3,
       "badgeName": "Built Different",
       "major": true
+    },
+    {
+      "name": "Maria M.",
+      "totalVisits": 697,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/host/40242/20971481.png?t=1786177684278",
+      "nextMilestone": 700,
+      "classesToGo": 3,
+      "badgeName": "The Immortal Standard",
+      "major": false
     },
     {
       "name": "Tina P.",
