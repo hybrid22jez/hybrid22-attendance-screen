@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "majorMilestones": [
     {
       "name": "Laura M.",
@@ -12,6 +12,15 @@
     }
   ],
   "everyLevelUp": [
+    {
+      "name": "Maria M.",
+      "milestone": 700,
+      "badgeName": "The Immortal Standard",
+      "major": false,
+      "totalVisits": 701,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/host/40242/20971481.png?t=1786177684278",
+      "date": "2026-12-04"
+    },
     {
       "name": "Moz D.",
       "milestone": 50,
@@ -51,6 +60,15 @@
   ],
   "almostThere": [
     {
+      "name": "Simone Z.",
+      "totalVisits": 49,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/13436140.png?t=1787205359640",
+      "nextMilestone": 50,
+      "classesToGo": 1,
+      "badgeName": "Progress Seeker",
+      "major": false
+    },
+    {
       "name": "Shana A.",
       "totalVisits": 49,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/29668276.png?t=1790814221882",
@@ -60,22 +78,22 @@
       "major": false
     },
     {
-      "name": "Simone Z.",
-      "totalVisits": 48,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/13436140.png?t=1787205359640",
-      "nextMilestone": 50,
+      "name": "Jezaem M.",
+      "totalVisits": 298,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20971109.png?t=1787480625885",
+      "nextMilestone": 300,
       "classesToGo": 2,
-      "badgeName": "Progress Seeker",
+      "badgeName": "Apex Athlete",
       "major": false
     },
     {
-      "name": "Jezaem M.",
-      "totalVisits": 297,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20971109.png?t=1787480625885",
-      "nextMilestone": 300,
-      "classesToGo": 3,
-      "badgeName": "Apex Athlete",
-      "major": false
+      "name": "Greg L.",
+      "totalVisits": 498,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/22082031.png?t=1795503708496",
+      "nextMilestone": 500,
+      "classesToGo": 2,
+      "badgeName": "The Relentless Machine",
+      "major": true
     },
     {
       "name": "Ashlee F.",
@@ -94,15 +112,6 @@
       "classesToGo": 3,
       "badgeName": "Built Different",
       "major": true
-    },
-    {
-      "name": "Maria M.",
-      "totalVisits": 697,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/host/40242/20971481.png?t=1786177684278",
-      "nextMilestone": 700,
-      "classesToGo": 3,
-      "badgeName": "The Immortal Standard",
-      "major": false
     },
     {
       "name": "Tina P.",
