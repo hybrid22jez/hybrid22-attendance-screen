@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-04",
-  "generatedAt": "2026-12-03T19:07:52.432Z",
+  "asOf": "2026-12-05",
+  "generatedAt": "2026-12-05T00:16:36.143Z",
   "goalDate": "2027-03-31",
   "plan": [
     {
@@ -36,46 +36,46 @@
     "joins": 31,
     "label": "Jul 2026"
   },
-  "daysOfData": 11,
+  "daysOfData": 12,
   "members": {
     "now": 195,
-    "pending": 3,
+    "pending": 1,
     "goal": 300,
     "start": 192,
     "startDate": "2026-11-23",
-    "frozen": 34,
+    "frozen": 35,
     "frozenNoEnd": 24,
     "frozenOverdue": 0,
     "weekly": [
-      192,
+      190,
       195
     ]
   },
   "mrr": null,
   "leads": {
-    "month": 6,
+    "month": 7,
     "weekly": [
       19,
       10,
-      7,
-      15,
-      30,
-      19,
-      15,
-      11,
       6,
+      16,
+      31,
+      18,
+      14,
+      12,
+      5,
       15,
-      17,
-      12
+      20,
+      10
     ]
   },
   "first": {
-    "month": 3,
-    "rate": 0.5,
+    "month": 4,
+    "rate": 0.5714285714285714,
     "target": 0.5,
     "weekly": [
-      0.6222222222222222,
-      0.5
+      0.56,
+      0.5714285714285714
     ]
   },
   "conv": {
@@ -83,40 +83,40 @@
     "twelve": 0.2,
     "n": 55,
     "converted": 11,
-    "notStarted": 3,
+    "notStarted": 1,
     "weekly": [
-      0.16666666666666666,
+      0.1694915254237288,
       0.2
     ]
   },
   "churn": {
-    "rate": 0.010471204188481676,
+    "rate": 0.015706806282722512,
     "target": 0.03,
-    "cancels": 2,
+    "cancels": 3,
     "startMembers": 191,
     "startDate": "2026-12-01",
     "weekly": [
-      0.03125,
-      0.010471204188481676
+      0.041666666666666664,
+      0.015706806282722512
     ]
   },
   "att": {
-    "rate": 2.0581196581196584,
+    "rate": 2.0222222222222226,
     "target": 2.6,
     "days": 6,
     "weekly": [
-      2.296875,
-      2.0581196581196584
+      2.2178947368421054,
+      2.0222222222222226
     ]
   },
   "cac": null,
   "netNew": {
-    "month": 3,
-    "joins": 5,
-    "cancels": 2,
+    "month": 4,
+    "joins": 7,
+    "cancels": 3,
     "weekly": [
-      2,
-      3
+      0,
+      4
     ]
   },
   "mrrAdded": null,
