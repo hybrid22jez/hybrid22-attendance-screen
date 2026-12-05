@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "majorMilestones": [
+    {
+      "name": "Greg L.",
+      "milestone": 500,
+      "badgeName": "The Relentless Machine",
+      "major": true,
+      "totalVisits": 500,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/22082031.png?t=1795503708496",
+      "date": "2026-12-05"
+    },
     {
       "name": "Laura M.",
       "milestone": 250,
@@ -12,6 +21,15 @@
     }
   ],
   "everyLevelUp": [
+    {
+      "name": "Simone Z.",
+      "milestone": 50,
+      "badgeName": "Progress Seeker",
+      "major": false,
+      "totalVisits": 50,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/13436140.png?t=1787205359640",
+      "date": "2026-12-05"
+    },
     {
       "name": "Maria M.",
       "milestone": 700,
@@ -29,45 +47,9 @@
       "totalVisits": 51,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/32494250.png?t=1782250758120",
       "date": "2026-12-01"
-    },
-    {
-      "name": "Teasha P.",
-      "milestone": 150,
-      "badgeName": "The Unstoppable",
-      "major": false,
-      "totalVisits": 150,
-      "photoUrl": null,
-      "date": "2026-11-28"
-    },
-    {
-      "name": "Brylee T.",
-      "milestone": 150,
-      "badgeName": "The Unstoppable",
-      "major": false,
-      "totalVisits": 150,
-      "photoUrl": null,
-      "date": "2026-11-28"
-    },
-    {
-      "name": "Rachelle B.",
-      "milestone": 50,
-      "badgeName": "Progress Seeker",
-      "major": false,
-      "totalVisits": 50,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/31142515.png?t=1789139999678",
-      "date": "2026-11-28"
     }
   ],
   "almostThere": [
-    {
-      "name": "Simone Z.",
-      "totalVisits": 49,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/13436140.png?t=1787205359640",
-      "nextMilestone": 50,
-      "classesToGo": 1,
-      "badgeName": "Progress Seeker",
-      "major": false
-    },
     {
       "name": "Shana A.",
       "totalVisits": 49,
@@ -87,27 +69,18 @@
       "major": false
     },
     {
-      "name": "Greg L.",
-      "totalVisits": 498,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/22082031.png?t=1795503708496",
-      "nextMilestone": 500,
+      "name": "Niamh M.",
+      "totalVisits": 98,
+      "photoUrl": null,
+      "nextMilestone": 100,
       "classesToGo": 2,
-      "badgeName": "The Relentless Machine",
+      "badgeName": "Built Different",
       "major": true
     },
     {
       "name": "Ashlee F.",
       "totalVisits": 97,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/30075766.png?t=1787186030226",
-      "nextMilestone": 100,
-      "classesToGo": 3,
-      "badgeName": "Built Different",
-      "major": true
-    },
-    {
-      "name": "Niamh M.",
-      "totalVisits": 97,
-      "photoUrl": null,
       "nextMilestone": 100,
       "classesToGo": 3,
       "badgeName": "Built Different",
