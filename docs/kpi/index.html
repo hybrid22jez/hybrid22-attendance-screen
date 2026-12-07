@@ -39,6 +39,16 @@ h1 span{color:var(--pink)}
 .pill.bad{background:rgba(255,107,107,.15);color:var(--bad)}
 .pill.none{background:#26262c;color:var(--mute)}
 svg.spark{width:100%;height:42px;margin-top:8px;display:block}
+.who{margin-top:10px;border-top:1px solid var(--line);padding-top:8px;font-size:12.5px}
+.who summary{cursor:pointer;color:var(--ink);font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:8px;padding:2px 0}
+.who summary::-webkit-details-marker{display:none}
+.who summary::after{content:"▾";color:var(--mute)}
+.who[open] summary::after{content:"▴"}
+.who ul{list-style:none;margin:6px 0 0;padding:0;max-height:260px;overflow:auto}
+.who li{display:flex;justify-content:space-between;gap:10px;padding:4px 0;border-top:1px solid var(--line);color:var(--mute)}
+.who li b{color:var(--ink);font-weight:500}
+.who .tag{font-size:11px;padding:1px 6px;border-radius:10px;background:#26262c;color:var(--mute);white-space:nowrap}
+.who .tag.yes{background:rgba(95,211,154,.15);color:var(--good)}
 .feeds{font-size:11.5px;color:var(--mute);margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
 .arrow{text-align:center;color:var(--pink);font-size:13px;font-weight:600;letter-spacing:.08em;margin:10px 0 0}
 .tip{position:fixed;pointer-events:none;background:#000;border:1px solid var(--line);color:var(--ink);font-size:12px;padding:5px 8px;border-radius:6px;display:none;z-index:9}
@@ -147,6 +157,15 @@ function kCard(o){
   if (o.feeds) el.insertAdjacentHTML("beforeend", `<div class="feeds">${o.feeds}</div>`);
   return el;
 }
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shortDate = d => new Date(d + "T00:00:00").toLocaleDateString("en-AU",{day:"numeric",month:"short"});
+// Owners view only: a dropdown of names. The TV file never has lists.
+function whoBox(title, rows, right){
+  if (!D.lists || !rows) return "";
+  if (!rows.length) return `<div class="who money"><span class="dim">${esc(title)}: none yet this month</span></div>`;
+  return `<details class="who money"><summary>${esc(title)} (${rows.length})</summary><ul>${rows.map(r=>`<li><span><b>${esc(r.name)}</b> · ${shortDate(r.date)}</span>${right(r)}</li>`).join("")}</ul></details>`;
+}
+const plan = r => r.plan ? `<span class="tag">${esc(r.plan.replace(/\s*\|.*$/,""))}</span>` : "";
 function planNow(){ const k=D.asOf.slice(0,7); return D.plan.find(p=>p.m===k) || (k<D.plan[0].m?null:D.plan[D.plan.length-1]); }
 const PRE = {label:"Plan starts 1 Dec ·", leads:null, conv:null, joins:null};
 
@@ -161,7 +180,8 @@ function render(){
 
   $("#drivers").append(
     kCard({nt:"Plan starts Dec", name:"Leads in (this month)", val:D.leads.month, target:P.leads, show:D.leads.month,
-      tgtText:P.leads==null?`${P.label} Dec target ${D.plan[0].leads} · new accounts and trial passes`:`${P.label} target ${P.leads} (about ${Math.round(P.leads/4.35)} a week) · new accounts and trial passes`, weekly:D.leads.weekly, fmt:v=>v+" leads that week", feeds:"Feeds net new members and CAC"}),
+      tgtText:P.leads==null?`${P.label} Dec target ${D.plan[0].leads} · new accounts and trial passes`:`${P.label} target ${P.leads} (about ${Math.round(P.leads/4.35)} a week) · new accounts and trial passes`,
+      extra: whoBox("Leads this month", D.lists?.leads, r => `<span>${r.joined?'<span class="tag yes">Joined</span>':r.firstClass?'<span class="tag">Been to a class</span>':'<span class="tag">No class yet</span>'}</span>`), weekly:D.leads.weekly, fmt:v=>v+" leads that week", feeds:"Feeds net new members and CAC"}),
     kCard({name:"First sessions (this month)", val:D.first?.rate, target:D.first?.target, show:D.first?D.first.month:"–",
       tgtText:D.first?`${pct(D.first.rate)} of this month's ${D.leads.month} leads have done a first class · target ${pct(D.first.target)}`:"", weekly:D.first?.weekly, fmt:pct, feeds:"The biggest leak: leads who never come to a class can't join"}),
     kCard({nt:"Plan starts Dec", name:"Leads converted", val:D.conv.rate, target:P.conv, show:pct(D.conv.rate),
@@ -180,7 +200,8 @@ function render(){
   const netNeeded = monthsLeft > 0 ? (D.members.goal - D.members.now) / monthsLeft : 0;
   $("#outputs").append(
     kCard({nt:"Plan starts Dec", name:"Net new members (this month)", val:D.netNew.month, target:P.joins==null?null:P.joins - Math.round(D.members.now*D.churn.target), show:(D.netNew.month>=0?"+":"")+D.netNew.month,
-      tgtText:`${D.netNew.joins} joined, ${D.netNew.cancels} cancelled${D.members.pending?`, ${D.members.pending} sold and starting soon`:''} · ${P.joins==null?'Dec plan: '+D.plan[0].joins:P.label+' plan: '+P.joins} joins · need about +${Math.ceil(netNeeded)} net a month to reach 300`, weekly:D.netNew.weekly, fmt:v=>(v>=0?"+":"")+v}));
+      tgtText:`${D.netNew.joins} joined, ${D.netNew.cancels} cancelled${D.members.pending?`, ${D.members.pending} sold and starting soon`:''} · ${P.joins==null?'Dec plan: '+D.plan[0].joins:P.label+' plan: '+P.joins} joins · need about +${Math.ceil(netNeeded)} net a month to reach 300`,
+      extra: whoBox("Joined this month", D.lists?.joins, plan) + whoBox("Cancelled this month", D.lists?.cancels, plan), weekly:D.netNew.weekly, fmt:v=>(v>=0?"+":"")+v}));
   if (money_ok) $("#outputs").append(
     kCard({name:"MRR added (this month)", cls:"money", val:D.mrrAdded, target:(D.mrr.goal-D.mrr.now)/(monthsLeft||1), show:money(D.mrrAdded),
       tgtText:`Need about ${money((D.mrr.goal-D.mrr.now)/(monthsLeft||1))} a month to reach $78k${D.mrr.unknownAmounts?` · ${D.mrr.unknownAmounts} members missing a payment amount`:""}`, weekly:D.mrr.weekly, fmt:money}));
