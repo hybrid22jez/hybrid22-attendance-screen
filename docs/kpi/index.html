@@ -49,6 +49,11 @@ svg.spark{width:100%;height:42px;margin-top:8px;display:block}
 .who li b{color:var(--ink);font-weight:500}
 .who .tag{font-size:11px;padding:1px 6px;border-radius:10px;background:#26262c;color:var(--mute);white-space:nowrap}
 .who .tag.yes{background:rgba(95,211,154,.15);color:var(--good)}
+.kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:12px}
+.kinds div{background:#1f1f24;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kinds b{display:block;font-size:24px;font-weight:800}
+.kinds span{font-size:12px;color:var(--mute)}
+.whos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 16px}
 .feeds{font-size:11.5px;color:var(--mute);margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
 .arrow{text-align:center;color:var(--pink);font-size:13px;font-weight:600;letter-spacing:.08em;margin:10px 0 0}
 .tip{position:fixed;pointer-events:none;background:#000;border:1px solid var(--line);color:var(--ink);font-size:12px;padding:5px 8px;border-radius:6px;display:none;z-index:9}
@@ -80,6 +85,9 @@ body.tv .feeds,body.tv .costs{font-size:12.5px;margin-top:10px;border-top:1px so
 
 <div class="label">The two goals</div>
 <div class="goals" id="goals"></div>
+
+<div class="label">Who's a member right now</div>
+<div id="current"></div>
 
 <div class="label">What drives them</div>
 <div class="flow" id="drivers"></div>
@@ -163,7 +171,7 @@ const shortDate = d => new Date(d + "T00:00:00").toLocaleDateString("en-AU",{day
 function whoBox(title, rows, right){
   if (!D.lists || !rows) return "";
   if (!rows.length) return `<div class="who money"><span class="dim">${esc(title)}: none yet this month</span></div>`;
-  return `<details class="who money"><summary>${esc(title)} (${rows.length})</summary><ul>${rows.map(r=>`<li><span><b>${esc(r.name)}</b> · ${shortDate(r.date)}</span>${right(r)}</li>`).join("")}</ul></details>`;
+  return `<details class="who money"><summary>${esc(title)} (${rows.length})</summary><ul>${rows.map(r=>`<li><span><b>${esc(r.name)}</b>${r.date?` · ${shortDate(r.date)}`:""}</span>${right(r)}</li>`).join("")}</ul></details>`;
 }
 const plan = r => r.plan ? `<span class="tag">${esc(r.plan.replace(/\s*\|.*$/,""))}</span>` : "";
 function planNow(){ const k=D.asOf.slice(0,7); return D.plan.find(p=>p.m===k) || (k<D.plan[0].m?null:D.plan[D.plan.length-1]); }
@@ -172,7 +180,23 @@ const PRE = {label:"Plan starts 1 Dec ·", leads:null, conv:null, joins:null};
 function render(){
   const P = planNow() || PRE;
   const money_ok = D.mrr != null;
-  ["#goals","#drivers","#outputs"].forEach(s => $(s).innerHTML = "");
+  ["#goals","#drivers","#outputs","#current"].forEach(s => $(s).innerHTML = "");
+  if (D.current) {
+    const C = D.current, byName = rows => rows && [...rows].sort((a,b)=>a.name.localeCompare(b.name));
+    const el = document.createElement("div"); el.className = "card";
+    el.innerHTML = `<div class="k"><div class="name">Current members (all types)</div></div>
+      <div style="font-size:40px;font-weight:800;line-height:1;margin-top:6px">${num(C.total)} <span style="font-size:15px;font-weight:500;color:var(--mute)">people with a current membership or pack</span></div>
+      <div class="kinds">
+        <div><b>${num(C.dd)}</b><span>Direct debit (count toward 300)</span></div>
+        <div><b>${num(C.upfront)}</b><span>Upfront</span></div>
+        <div><b>${num(C.packs)}</b><span>Class packs</span></div>
+        ${C.eoy?`<div><b>${num(C.eoy)}</b><span>End of Year $50/wk promo</span></div>`:""}
+        <div><b>${num(C.frozen)}</b><span>Frozen direct debit (not in total)</span></div>
+      </div>
+      <div class="whos">${whoBox("Active direct debit members", byName(D.lists?.active), plan)}${whoBox("Frozen members", byName(D.lists?.frozen), r => `<span class="tag">${r.until?"back "+shortDate(r.until):"no end date"}</span>`)}</div>
+      <div style="margin-top:8px;font-size:12.5px;color:var(--mute)">Each person counted once. Trials, casuals, Recovery Lounge and complimentary passes aren't included.</div>`;
+    $("#current").append(el);
+  }
   $("#sub").textContent = `Goal: 300 members and $78k MRR by 31 March 2027 · updated ${new Date(D.generatedAt).toLocaleString("en-AU",{timeZone:"Australia/Melbourne",weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"})}`;
   $("#notes").textContent = (D.notes||[]).join(" ");
   $("#goals").append(goalCard("Members", D.members.now, D.members.goal, D.members.start, num));
@@ -201,7 +225,7 @@ function render(){
   $("#outputs").append(
     kCard({nt:"Plan starts Dec", name:"Net new members (this month)", val:D.netNew.month, target:P.joins==null?null:P.joins - Math.round(D.members.now*D.churn.target), show:(D.netNew.month>=0?"+":"")+D.netNew.month,
       tgtText:`${D.netNew.joins} joined, ${D.netNew.cancels} cancelled${D.members.pending?`, ${D.members.pending} sold and starting soon`:''} · ${P.joins==null?'Dec plan: '+D.plan[0].joins:P.label+' plan: '+P.joins} joins · need about +${Math.ceil(netNeeded)} net a month to reach 300`,
-      extra: whoBox("Joined this month", D.lists?.joins, plan) + whoBox("Cancelled this month", D.lists?.cancels, plan), weekly:D.netNew.weekly, fmt:v=>(v>=0?"+":"")+v}));
+      extra: whoBox("Joined this month", D.lists?.joins, plan) + whoBox("Cancelled this month", D.lists?.cancels, plan) + (D.lists?.lapses?.length ? whoBox("Back after failed payments (not counted)", D.lists.lapses, r => `<span class="tag">off ${shortDate(r.droppedOn)}</span>`) : ""), weekly:D.netNew.weekly, fmt:v=>(v>=0?"+":"")+v}));
   if (money_ok) $("#outputs").append(
     kCard({name:"MRR added (this month)", cls:"money", val:D.mrrAdded, target:(D.mrr.goal-D.mrr.now)/(monthsLeft||1), show:money(D.mrrAdded),
       tgtText:`Need about ${money((D.mrr.goal-D.mrr.now)/(monthsLeft||1))} a month to reach $78k${D.mrr.unknownAmounts?` · ${D.mrr.unknownAmounts} members missing a payment amount`:""}`, weekly:D.mrr.weekly, fmt:money}));
