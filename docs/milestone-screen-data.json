@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-08",
   "majorMilestones": [
     {
       "name": "Greg L.",
@@ -9,15 +9,6 @@
       "totalVisits": 500,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/22082031.png?t=1795503708496",
       "date": "2026-12-05"
-    },
-    {
-      "name": "Laura M.",
-      "milestone": 250,
-      "badgeName": "Super Saiyan",
-      "major": true,
-      "totalVisits": 251,
-      "photoUrl": null,
-      "date": "2026-12-01"
     }
   ],
   "everyLevelUp": [
@@ -38,18 +29,18 @@
       "totalVisits": 701,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/host/40242/20971481.png?t=1786177684278",
       "date": "2026-12-04"
-    },
-    {
-      "name": "Moz D.",
-      "milestone": 50,
-      "badgeName": "Progress Seeker",
-      "major": false,
-      "totalVisits": 51,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/32494250.png?t=1782250758120",
-      "date": "2026-12-01"
     }
   ],
   "almostThere": [
+    {
+      "name": "Jezaem M.",
+      "totalVisits": 299,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20971109.png?t=1787480625885",
+      "nextMilestone": 300,
+      "classesToGo": 1,
+      "badgeName": "Apex Athlete",
+      "major": false
+    },
     {
       "name": "Shana A.",
       "totalVisits": 49,
@@ -57,15 +48,6 @@
       "nextMilestone": 50,
       "classesToGo": 1,
       "badgeName": "Progress Seeker",
-      "major": false
-    },
-    {
-      "name": "Jezaem M.",
-      "totalVisits": 298,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20971109.png?t=1787480625885",
-      "nextMilestone": 300,
-      "classesToGo": 2,
-      "badgeName": "Apex Athlete",
       "major": false
     },
     {
@@ -78,6 +60,15 @@
       "major": true
     },
     {
+      "name": "Wendy C.",
+      "totalVisits": 147,
+      "photoUrl": null,
+      "nextMilestone": 150,
+      "classesToGo": 3,
+      "badgeName": "The Unstoppable",
+      "major": false
+    },
+    {
       "name": "Ashlee F.",
       "totalVisits": 97,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/30075766.png?t=1787186030226",
@@ -85,15 +76,6 @@
       "classesToGo": 3,
       "badgeName": "Built Different",
       "major": true
-    },
-    {
-      "name": "Tina P.",
-      "totalVisits": 47,
-      "photoUrl": null,
-      "nextMilestone": 50,
-      "classesToGo": 3,
-      "badgeName": "Progress Seeker",
-      "major": false
     }
   ]
 }
