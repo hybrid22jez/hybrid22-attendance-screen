@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "majorMilestones": [
     {
       "name": "Greg L.",
@@ -51,6 +51,15 @@
       "major": false
     },
     {
+      "name": "Wendy C.",
+      "totalVisits": 148,
+      "photoUrl": null,
+      "nextMilestone": 150,
+      "classesToGo": 2,
+      "badgeName": "The Unstoppable",
+      "major": false
+    },
+    {
       "name": "Niamh M.",
       "totalVisits": 98,
       "photoUrl": null,
@@ -60,15 +69,6 @@
       "major": true
     },
     {
-      "name": "Wendy C.",
-      "totalVisits": 147,
-      "photoUrl": null,
-      "nextMilestone": 150,
-      "classesToGo": 3,
-      "badgeName": "The Unstoppable",
-      "major": false
-    },
-    {
       "name": "Ashlee F.",
       "totalVisits": 97,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/30075766.png?t=1787186030226",
@@ -76,6 +76,15 @@
       "classesToGo": 3,
       "badgeName": "Built Different",
       "major": true
+    },
+    {
+      "name": "Tina P.",
+      "totalVisits": 47,
+      "photoUrl": null,
+      "nextMilestone": 50,
+      "classesToGo": 3,
+      "badgeName": "Progress Seeker",
+      "major": false
     }
   ]
 }
