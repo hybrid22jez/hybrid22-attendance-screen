@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "majorMilestones": [
     {
       "name": "Greg L.",
@@ -33,6 +33,15 @@
   ],
   "almostThere": [
     {
+      "name": "Niamh M.",
+      "totalVisits": 99,
+      "photoUrl": null,
+      "nextMilestone": 100,
+      "classesToGo": 1,
+      "badgeName": "Built Different",
+      "major": true
+    },
+    {
       "name": "Jezaem M.",
       "totalVisits": 299,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20971109.png?t=1787480625885",
@@ -40,6 +49,24 @@
       "classesToGo": 1,
       "badgeName": "Apex Athlete",
       "major": false
+    },
+    {
+      "name": "Wendy C.",
+      "totalVisits": 149,
+      "photoUrl": null,
+      "nextMilestone": 150,
+      "classesToGo": 1,
+      "badgeName": "The Unstoppable",
+      "major": false
+    },
+    {
+      "name": "Ashlee F.",
+      "totalVisits": 99,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/30075766.png?t=1787186030226",
+      "nextMilestone": 100,
+      "classesToGo": 1,
+      "badgeName": "Built Different",
+      "major": true
     },
     {
       "name": "Shana A.",
@@ -51,31 +78,22 @@
       "major": false
     },
     {
-      "name": "Wendy C.",
-      "totalVisits": 148,
+      "name": "Dee P.",
+      "totalVisits": 47,
       "photoUrl": null,
-      "nextMilestone": 150,
-      "classesToGo": 2,
-      "badgeName": "The Unstoppable",
+      "nextMilestone": 50,
+      "classesToGo": 3,
+      "badgeName": "Progress Seeker",
       "major": false
     },
     {
-      "name": "Niamh M.",
-      "totalVisits": 98,
+      "name": "Josh B.",
+      "totalVisits": 47,
       "photoUrl": null,
-      "nextMilestone": 100,
-      "classesToGo": 2,
-      "badgeName": "Built Different",
-      "major": true
-    },
-    {
-      "name": "Ashlee F.",
-      "totalVisits": 97,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/30075766.png?t=1787186030226",
-      "nextMilestone": 100,
+      "nextMilestone": 50,
       "classesToGo": 3,
-      "badgeName": "Built Different",
-      "major": true
+      "badgeName": "Progress Seeker",
+      "major": false
     },
     {
       "name": "Tina P.",
