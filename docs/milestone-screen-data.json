@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "majorMilestones": [
     {
       "name": "Greg L.",
@@ -20,15 +20,6 @@
       "totalVisits": 50,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/13436140.png?t=1787205359640",
       "date": "2026-12-05"
-    },
-    {
-      "name": "Maria M.",
-      "milestone": 700,
-      "badgeName": "The Immortal Standard",
-      "major": false,
-      "totalVisits": 701,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/host/40242/20971481.png?t=1786177684278",
-      "date": "2026-12-04"
     }
   ],
   "almostThere": [
@@ -90,6 +81,15 @@
       "name": "Josh B.",
       "totalVisits": 47,
       "photoUrl": null,
+      "nextMilestone": 50,
+      "classesToGo": 3,
+      "badgeName": "Progress Seeker",
+      "major": false
+    },
+    {
+      "name": "Aaliyah C.",
+      "totalVisits": 47,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/32778046.png?t=1788917596657",
       "nextMilestone": 50,
       "classesToGo": 3,
       "badgeName": "Progress Seeker",
