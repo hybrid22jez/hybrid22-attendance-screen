@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-11",
-  "generatedAt": "2026-12-11T00:15:57.744Z",
+  "generatedAt": "2026-12-11T08:42:33.738Z",
   "goalDate": "2027-03-31",
   "plan": [
     {
@@ -43,15 +43,15 @@
     "upfront": 12,
     "packs": 44,
     "eoy": 5,
-    "frozen": 34
+    "frozen": 35
   },
   "members": {
     "now": 194,
-    "pending": 6,
+    "pending": 7,
     "goal": 300,
     "start": 192,
     "startDate": "2026-11-23",
-    "frozen": 34,
+    "frozen": 35,
     "frozenNoEnd": 23,
     "frozenOverdue": 0,
     "weekly": [
@@ -62,7 +62,7 @@
   },
   "mrr": null,
   "leads": {
-    "month": 16,
+    "month": 18,
     "weekly": [
       10,
       7,
@@ -75,62 +75,62 @@
       15,
       17,
       13,
-      9
+      11
     ]
   },
   "first": {
     "month": 7,
-    "rate": 0.4375,
+    "rate": 0.3888888888888889,
     "target": 0.5,
     "weekly": [
       0.6222222222222222,
       0.5,
-      0.4375
+      0.3888888888888889
     ]
   },
   "conv": {
-    "rate": 0.25925925925925924,
-    "twelve": 0.25925925925925924,
-    "n": 54,
-    "converted": 14,
-    "notStarted": 5,
+    "rate": 0.26785714285714285,
+    "twelve": 0.26785714285714285,
+    "n": 56,
+    "converted": 15,
+    "notStarted": 6,
     "weekly": [
       0.16666666666666666,
       0.2,
-      0.25925925925925924
+      0.26785714285714285
     ]
   },
   "churn": {
-    "rate": 0.031413612565445025,
+    "rate": 0.02617801047120419,
     "target": 0.03,
-    "cancels": 6,
+    "cancels": 5,
     "startMembers": 191,
     "startDate": "2026-12-01",
     "weekly": [
       0.03125,
       0.010471204188481676,
-      0.031413612565445025
+      0.02617801047120419
     ]
   },
   "att": {
-    "rate": 1.443298969072165,
+    "rate": 1.5360824742268042,
     "target": 2.6,
     "days": 7,
     "weekly": [
       2.296875,
       2.0581196581196584,
-      1.443298969072165
+      1.5360824742268042
     ]
   },
   "cac": null,
   "netNew": {
-    "month": 2,
+    "month": 3,
     "joins": 8,
-    "cancels": 6,
+    "cancels": 5,
     "weekly": [
       2,
       3,
-      2
+      3
     ]
   },
   "mrrAdded": null,
