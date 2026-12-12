@@ -1,36 +1,26 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-12",
   "majorMilestones": [
     {
-      "name": "Greg L.",
-      "milestone": 500,
-      "badgeName": "The Relentless Machine",
+      "name": "Niamh M.",
+      "milestone": 100,
+      "badgeName": "Built Different",
       "major": true,
-      "totalVisits": 500,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/22082031.png?t=1795503708496",
-      "date": "2026-12-05"
+      "totalVisits": 100,
+      "photoUrl": null,
+      "date": "2026-12-12"
     }
   ],
-  "everyLevelUp": [
-    {
-      "name": "Simone Z.",
-      "milestone": 50,
-      "badgeName": "Progress Seeker",
-      "major": false,
-      "totalVisits": 50,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/13436140.png?t=1787205359640",
-      "date": "2026-12-05"
-    }
-  ],
+  "everyLevelUp": [],
   "almostThere": [
     {
-      "name": "Niamh M.",
-      "totalVisits": 99,
+      "name": "Wendy C.",
+      "totalVisits": 149,
       "photoUrl": null,
-      "nextMilestone": 100,
+      "nextMilestone": 150,
       "classesToGo": 1,
-      "badgeName": "Built Different",
-      "major": true
+      "badgeName": "The Unstoppable",
+      "major": false
     },
     {
       "name": "Jezaem M.",
@@ -39,15 +29,6 @@
       "nextMilestone": 300,
       "classesToGo": 1,
       "badgeName": "Apex Athlete",
-      "major": false
-    },
-    {
-      "name": "Wendy C.",
-      "totalVisits": 149,
-      "photoUrl": null,
-      "nextMilestone": 150,
-      "classesToGo": 1,
-      "badgeName": "The Unstoppable",
       "major": false
     },
     {
@@ -67,6 +48,15 @@
       "classesToGo": 1,
       "badgeName": "Progress Seeker",
       "major": false
+    },
+    {
+      "name": "Alanah F.",
+      "totalVisits": 97,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/31406581.png?t=1787192786740",
+      "nextMilestone": 100,
+      "classesToGo": 3,
+      "badgeName": "Built Different",
+      "major": true
     },
     {
       "name": "Dee P.",
