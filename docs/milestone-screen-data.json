@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-14",
   "majorMilestones": [
     {
       "name": "Niamh M.",
@@ -13,6 +13,15 @@
   ],
   "everyLevelUp": [
     {
+      "name": "Jezaem M.",
+      "milestone": 300,
+      "badgeName": "Apex Athlete",
+      "major": false,
+      "totalVisits": 300,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20971109.png?t=1787480625885",
+      "date": "2026-12-14"
+    },
+    {
       "name": "Wendy C.",
       "milestone": 150,
       "badgeName": "The Unstoppable",
@@ -23,15 +32,6 @@
     }
   ],
   "almostThere": [
-    {
-      "name": "Jezaem M.",
-      "totalVisits": 299,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20971109.png?t=1787480625885",
-      "nextMilestone": 300,
-      "classesToGo": 1,
-      "badgeName": "Apex Athlete",
-      "major": false
-    },
     {
       "name": "Ashlee F.",
       "totalVisits": 99,
@@ -61,10 +61,10 @@
     },
     {
       "name": "Josh B.",
-      "totalVisits": 47,
+      "totalVisits": 48,
       "photoUrl": null,
       "nextMilestone": 50,
-      "classesToGo": 3,
+      "classesToGo": 2,
       "badgeName": "Progress Seeker",
       "major": false
     },
@@ -79,15 +79,6 @@
     },
     {
       "name": "Dee P.",
-      "totalVisits": 47,
-      "photoUrl": null,
-      "nextMilestone": 50,
-      "classesToGo": 3,
-      "badgeName": "Progress Seeker",
-      "major": false
-    },
-    {
-      "name": "Tina P.",
       "totalVisits": 47,
       "photoUrl": null,
       "nextMilestone": 50,
