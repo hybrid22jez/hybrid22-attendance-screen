@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-16",
-  "generatedAt": "2026-12-15T13:32:01.062Z",
+  "generatedAt": "2026-12-16T08:11:45.517Z",
   "goalDate": "2027-03-31",
   "plan": [
     {
@@ -38,27 +38,27 @@
   },
   "daysOfData": 23,
   "current": {
-    "total": 246,
-    "dd": 186,
-    "upfront": 12,
-    "packs": 43,
+    "total": 245,
+    "dd": 185,
+    "upfront": 11,
+    "packs": 44,
     "eoy": 5,
-    "frozen": 42
+    "frozen": 43
   },
   "members": {
-    "now": 186,
-    "pending": 7,
+    "now": 185,
+    "pending": 6,
     "goal": 300,
     "start": 192,
     "startDate": "2026-11-23",
-    "frozen": 42,
-    "frozenNoEnd": 25,
+    "frozen": 43,
+    "frozenNoEnd": 24,
     "frozenOverdue": 0,
     "weekly": [
       189,
       191,
       195,
-      186
+      185
     ]
   },
   "mrr": null,
@@ -95,7 +95,7 @@
     "twelve": 0.2222222222222222,
     "n": 54,
     "converted": 12,
-    "notStarted": 6,
+    "notStarted": 5,
     "weekly": [
       0.17647058823529413,
       0.21428571428571427,
@@ -104,34 +104,34 @@
     ]
   },
   "churn": {
-    "rate": 0.04712041884816754,
+    "rate": 0.05235602094240838,
     "target": 0.03,
-    "cancels": 9,
+    "cancels": 10,
     "startMembers": 191,
     "startDate": "2026-12-01",
     "weekly": [
       0.020833333333333332,
       0.010471204188481676,
       0.02617801047120419,
-      0.04712041884816754
+      0.05235602094240838
     ]
   },
   "att": {
-    "rate": 1.3440860215053763,
+    "rate": 1.6162162162162161,
     "target": 2.6,
     "days": 7,
     "weekly": [
       2.5925925925925926,
       1.9162303664921465,
       1.7384615384615385,
-      1.3440860215053763
+      1.6162162162162161
     ]
   },
   "cac": null,
   "netNew": {
     "month": 2,
-    "joins": 11,
-    "cancels": 9,
+    "joins": 12,
+    "cancels": 10,
     "weekly": [
       -2,
       -1,
