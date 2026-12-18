@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "majorMilestones": [
     {
       "name": "Ashlee F.",
@@ -9,18 +9,18 @@
       "totalVisits": 100,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/30075766.png?t=1787186030226",
       "date": "2026-12-16"
-    },
-    {
-      "name": "Niamh M.",
-      "milestone": 100,
-      "badgeName": "Built Different",
-      "major": true,
-      "totalVisits": 100,
-      "photoUrl": null,
-      "date": "2026-12-12"
     }
   ],
   "everyLevelUp": [
+    {
+      "name": "Vikkii D.",
+      "milestone": 50,
+      "badgeName": "Progress Seeker",
+      "major": false,
+      "totalVisits": 50,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20972477.png?t=1790507147828",
+      "date": "2026-12-19"
+    },
     {
       "name": "Aaliyah C.",
       "milestone": 50,
@@ -60,12 +60,21 @@
   ],
   "almostThere": [
     {
-      "name": "Vikkii D.",
-      "totalVisits": 49,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20972477.png?t=1790507147828",
-      "nextMilestone": 50,
+      "name": "Alanah F.",
+      "totalVisits": 99,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/31406581.png?t=1787192786740",
+      "nextMilestone": 100,
       "classesToGo": 1,
-      "badgeName": "Progress Seeker",
+      "badgeName": "Built Different",
+      "major": true
+    },
+    {
+      "name": "Gabriella C.",
+      "totalVisits": 149,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/28069509.png?t=1787639317801",
+      "nextMilestone": 150,
+      "classesToGo": 1,
+      "badgeName": "The Unstoppable",
       "major": false
     },
     {
@@ -78,21 +87,30 @@
       "major": false
     },
     {
-      "name": "Alanah F.",
-      "totalVisits": 98,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/31406581.png?t=1787192786740",
-      "nextMilestone": 100,
+      "name": "Lynda T.",
+      "totalVisits": 298,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/23472975.png?t=1786530391186",
+      "nextMilestone": 300,
       "classesToGo": 2,
-      "badgeName": "Built Different",
-      "major": true
+      "badgeName": "Apex Athlete",
+      "major": false
     },
     {
-      "name": "Gabriella C.",
-      "totalVisits": 148,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/28069509.png?t=1787639317801",
+      "name": "Chris R.",
+      "totalVisits": 147,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20970561.png?t=1787179549144",
       "nextMilestone": 150,
-      "classesToGo": 2,
+      "classesToGo": 3,
       "badgeName": "The Unstoppable",
+      "major": false
+    },
+    {
+      "name": "Chloe T.",
+      "totalVisits": 197,
+      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20972374.png?t=1783042640255",
+      "nextMilestone": 200,
+      "classesToGo": 3,
+      "badgeName": "Hybrid Royalty",
       "major": false
     },
     {
@@ -102,15 +120,6 @@
       "nextMilestone": 150,
       "classesToGo": 3,
       "badgeName": "The Unstoppable",
-      "major": false
-    },
-    {
-      "name": "Lynda T.",
-      "totalVisits": 297,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/23472975.png?t=1786530391186",
-      "nextMilestone": 300,
-      "classesToGo": 3,
-      "badgeName": "Apex Athlete",
       "major": false
     },
     {
