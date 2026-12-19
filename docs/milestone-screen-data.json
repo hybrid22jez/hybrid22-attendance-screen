@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "majorMilestones": [
     {
       "name": "Ashlee F.",
@@ -47,15 +47,6 @@
       "totalVisits": 300,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20971109.png?t=1787480625885",
       "date": "2026-12-14"
-    },
-    {
-      "name": "Wendy C.",
-      "milestone": 150,
-      "badgeName": "The Unstoppable",
-      "major": false,
-      "totalVisits": 150,
-      "photoUrl": null,
-      "date": "2026-12-13"
     }
   ],
   "almostThere": [
