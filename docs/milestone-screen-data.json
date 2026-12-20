@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "majorMilestones": [
     {
       "name": "Ashlee F.",
@@ -38,15 +38,6 @@
       "totalVisits": 50,
       "photoUrl": null,
       "date": "2026-12-17"
-    },
-    {
-      "name": "Jezaem M.",
-      "milestone": 300,
-      "badgeName": "Apex Athlete",
-      "major": false,
-      "totalVisits": 300,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20971109.png?t=1787480625885",
-      "date": "2026-12-14"
     }
   ],
   "almostThere": [
@@ -93,15 +84,6 @@
       "nextMilestone": 150,
       "classesToGo": 3,
       "badgeName": "The Unstoppable",
-      "major": false
-    },
-    {
-      "name": "Chloe T.",
-      "totalVisits": 197,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20972374.png?t=1783042640255",
-      "nextMilestone": 200,
-      "classesToGo": 3,
-      "badgeName": "Hybrid Royalty",
       "major": false
     },
     {
