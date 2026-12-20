@@ -42,48 +42,39 @@
   ],
   "almostThere": [
     {
-      "name": "Alanah F.",
-      "totalVisits": 99,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/31406581.png?t=1787192786740",
-      "nextMilestone": 100,
-      "classesToGo": 1,
-      "badgeName": "Built Different",
-      "major": true
-    },
-    {
-      "name": "Gabriella C.",
-      "totalVisits": 149,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/28069509.png?t=1787639317801",
-      "nextMilestone": 150,
-      "classesToGo": 1,
-      "badgeName": "The Unstoppable",
-      "major": false
-    },
-    {
       "name": "Shana A.",
       "totalVisits": 49,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/29668276.png?t=1790814221882",
+      "photoUrl": null,
       "nextMilestone": 50,
       "classesToGo": 1,
       "badgeName": "Progress Seeker",
       "major": false
     },
     {
-      "name": "Lynda T.",
-      "totalVisits": 298,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/23472975.png?t=1786530391186",
-      "nextMilestone": 300,
-      "classesToGo": 2,
-      "badgeName": "Apex Athlete",
+      "name": "Gabriella C.",
+      "totalVisits": 149,
+      "photoUrl": null,
+      "nextMilestone": 150,
+      "classesToGo": 1,
+      "badgeName": "The Unstoppable",
       "major": false
     },
     {
-      "name": "Chris R.",
-      "totalVisits": 147,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20970561.png?t=1787179549144",
-      "nextMilestone": 150,
-      "classesToGo": 3,
-      "badgeName": "The Unstoppable",
+      "name": "Alanah F.",
+      "totalVisits": 99,
+      "photoUrl": null,
+      "nextMilestone": 100,
+      "classesToGo": 1,
+      "badgeName": "Built Different",
+      "major": true
+    },
+    {
+      "name": "Lynda T.",
+      "totalVisits": 298,
+      "photoUrl": null,
+      "nextMilestone": 300,
+      "classesToGo": 2,
+      "badgeName": "Apex Athlete",
       "major": false
     },
     {
@@ -96,12 +87,30 @@
       "major": false
     },
     {
+      "name": "Rosalina N.",
+      "totalVisits": 47,
+      "photoUrl": null,
+      "nextMilestone": 50,
+      "classesToGo": 3,
+      "badgeName": "Progress Seeker",
+      "major": false
+    },
+    {
       "name": "Dee P.",
       "totalVisits": 47,
       "photoUrl": null,
       "nextMilestone": 50,
       "classesToGo": 3,
       "badgeName": "Progress Seeker",
+      "major": false
+    },
+    {
+      "name": "Chris R.",
+      "totalVisits": 147,
+      "photoUrl": null,
+      "nextMilestone": 150,
+      "classesToGo": 3,
+      "badgeName": "The Unstoppable",
       "major": false
     }
   ]
