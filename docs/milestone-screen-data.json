@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-22",
-  "majorMilestones": [
-    {
-      "name": "Ashlee F.",
-      "milestone": 100,
-      "badgeName": "Built Different",
-      "major": true,
-      "totalVisits": 100,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/30075766.png?t=1787186030226",
-      "date": "2026-12-16"
-    }
-  ],
+  "generatedAt": "2026-12-23",
+  "majorMilestones": [],
   "everyLevelUp": [
     {
       "name": "Gabriella C.",
@@ -75,6 +65,15 @@
       "nextMilestone": 150,
       "classesToGo": 2,
       "badgeName": "The Unstoppable",
+      "major": false
+    },
+    {
+      "name": "Chloe T.",
+      "totalVisits": 198,
+      "photoUrl": null,
+      "nextMilestone": 200,
+      "classesToGo": 2,
+      "badgeName": "Hybrid Royalty",
       "major": false
     },
     {
