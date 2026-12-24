@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "majorMilestones": [],
   "everyLevelUp": [
     {
@@ -19,15 +19,6 @@
       "totalVisits": 50,
       "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/20972477.png?t=1790507147828",
       "date": "2026-12-19"
-    },
-    {
-      "name": "Aaliyah C.",
-      "milestone": 50,
-      "badgeName": "Progress Seeker",
-      "major": false,
-      "totalVisits": 51,
-      "photoUrl": "https://ribbon-technologes-images.s3.us-east-2.amazonaws.com/ribbon-app-member-profiles/32778046.png?t=1788917596657",
-      "date": "2026-12-18"
     }
   ],
   "almostThere": [
@@ -77,6 +68,15 @@
       "major": false
     },
     {
+      "name": "Chris R.",
+      "totalVisits": 148,
+      "photoUrl": null,
+      "nextMilestone": 150,
+      "classesToGo": 2,
+      "badgeName": "The Unstoppable",
+      "major": false
+    },
+    {
       "name": "Chloe T.",
       "totalVisits": 198,
       "photoUrl": null,
@@ -84,6 +84,15 @@
       "classesToGo": 2,
       "badgeName": "Hybrid Royalty",
       "major": false
+    },
+    {
+      "name": "Dane K.",
+      "totalVisits": 497,
+      "photoUrl": null,
+      "nextMilestone": 500,
+      "classesToGo": 3,
+      "badgeName": "The Relentless Machine",
+      "major": true
     },
     {
       "name": "Dee P.",
@@ -104,13 +113,13 @@
       "major": false
     },
     {
-      "name": "Chris R.",
-      "totalVisits": 147,
+      "name": "Andrew R.",
+      "totalVisits": 97,
       "photoUrl": null,
-      "nextMilestone": 150,
+      "nextMilestone": 100,
       "classesToGo": 3,
-      "badgeName": "The Unstoppable",
-      "major": false
+      "badgeName": "Built Different",
+      "major": true
     }
   ]
 }
