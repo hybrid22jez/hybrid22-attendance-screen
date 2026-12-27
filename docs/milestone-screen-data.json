@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "majorMilestones": [],
   "everyLevelUp": [
+    {
+      "name": "Lynda T.",
+      "milestone": 300,
+      "badgeName": "Apex Athlete",
+      "major": false,
+      "totalVisits": 300,
+      "photoUrl": null,
+      "date": "2026-12-28"
+    },
     {
       "name": "Gabriella C.",
       "milestone": 150,
@@ -39,15 +48,6 @@
       "classesToGo": 1,
       "badgeName": "Built Different",
       "major": true
-    },
-    {
-      "name": "Lynda T.",
-      "totalVisits": 299,
-      "photoUrl": null,
-      "nextMilestone": 300,
-      "classesToGo": 1,
-      "badgeName": "Apex Athlete",
-      "major": false
     },
     {
       "name": "Rosalina N.",
