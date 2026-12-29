@@ -1,7 +1,26 @@
 {
-  "generatedAt": "2026-12-29",
-  "majorMilestones": [],
+  "generatedAt": "2026-12-30",
+  "majorMilestones": [
+    {
+      "name": "Alanah F.",
+      "milestone": 100,
+      "badgeName": "Built Different",
+      "major": true,
+      "totalVisits": 100,
+      "photoUrl": null,
+      "date": "2026-12-30"
+    }
+  ],
   "everyLevelUp": [
+    {
+      "name": "Chris R.",
+      "milestone": 150,
+      "badgeName": "The Unstoppable",
+      "major": false,
+      "totalVisits": 150,
+      "photoUrl": null,
+      "date": "2026-12-30"
+    },
     {
       "name": "Lynda T.",
       "milestone": 300,
@@ -32,30 +51,21 @@
       "major": false
     },
     {
-      "name": "Alanah F.",
+      "name": "Dane K.",
+      "totalVisits": 499,
+      "photoUrl": null,
+      "nextMilestone": 500,
+      "classesToGo": 1,
+      "badgeName": "The Relentless Machine",
+      "major": true
+    },
+    {
+      "name": "Andrew R.",
       "totalVisits": 99,
       "photoUrl": null,
       "nextMilestone": 100,
       "classesToGo": 1,
       "badgeName": "Built Different",
-      "major": true
-    },
-    {
-      "name": "Chris R.",
-      "totalVisits": 149,
-      "photoUrl": null,
-      "nextMilestone": 150,
-      "classesToGo": 1,
-      "badgeName": "The Unstoppable",
-      "major": false
-    },
-    {
-      "name": "Dane K.",
-      "totalVisits": 498,
-      "photoUrl": null,
-      "nextMilestone": 500,
-      "classesToGo": 2,
-      "badgeName": "The Relentless Machine",
       "major": true
     },
     {
@@ -68,15 +78,6 @@
       "major": false
     },
     {
-      "name": "Andrew R.",
-      "totalVisits": 98,
-      "photoUrl": null,
-      "nextMilestone": 100,
-      "classesToGo": 2,
-      "badgeName": "Built Different",
-      "major": true
-    },
-    {
       "name": "Chloe T.",
       "totalVisits": 198,
       "photoUrl": null,
@@ -86,7 +87,16 @@
       "major": false
     },
     {
-      "name": "Dee P.",
+      "name": "Vitolina H.",
+      "totalVisits": 97,
+      "photoUrl": null,
+      "nextMilestone": 100,
+      "classesToGo": 3,
+      "badgeName": "Built Different",
+      "major": true
+    },
+    {
+      "name": "Andrew P.",
       "totalVisits": 47,
       "photoUrl": null,
       "nextMilestone": 50,
@@ -95,7 +105,7 @@
       "major": false
     },
     {
-      "name": "Andrew P.",
+      "name": "Dee P.",
       "totalVisits": 47,
       "photoUrl": null,
       "nextMilestone": 50,
