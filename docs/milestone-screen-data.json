@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "majorMilestones": [],
   "everyLevelUp": [
     {
@@ -10,15 +10,6 @@
       "totalVisits": 300,
       "photoUrl": null,
       "date": "2026-12-28"
-    },
-    {
-      "name": "Gabriella C.",
-      "milestone": 150,
-      "badgeName": "The Unstoppable",
-      "major": false,
-      "totalVisits": 150,
-      "photoUrl": null,
-      "date": "2026-12-22"
     }
   ],
   "almostThere": [
@@ -50,6 +41,24 @@
       "major": true
     },
     {
+      "name": "Chris R.",
+      "totalVisits": 149,
+      "photoUrl": null,
+      "nextMilestone": 150,
+      "classesToGo": 1,
+      "badgeName": "The Unstoppable",
+      "major": false
+    },
+    {
+      "name": "Dane K.",
+      "totalVisits": 498,
+      "photoUrl": null,
+      "nextMilestone": 500,
+      "classesToGo": 2,
+      "badgeName": "The Relentless Machine",
+      "major": true
+    },
+    {
       "name": "Rosalina N.",
       "totalVisits": 48,
       "photoUrl": null,
@@ -59,13 +68,13 @@
       "major": false
     },
     {
-      "name": "Chris R.",
-      "totalVisits": 148,
+      "name": "Andrew R.",
+      "totalVisits": 98,
       "photoUrl": null,
-      "nextMilestone": 150,
+      "nextMilestone": 100,
       "classesToGo": 2,
-      "badgeName": "The Unstoppable",
-      "major": false
+      "badgeName": "Built Different",
+      "major": true
     },
     {
       "name": "Chloe T.",
@@ -75,15 +84,6 @@
       "classesToGo": 2,
       "badgeName": "Hybrid Royalty",
       "major": false
-    },
-    {
-      "name": "Dane K.",
-      "totalVisits": 497,
-      "photoUrl": null,
-      "nextMilestone": 500,
-      "classesToGo": 3,
-      "badgeName": "The Relentless Machine",
-      "major": true
     },
     {
       "name": "Dee P.",
@@ -102,15 +102,6 @@
       "classesToGo": 3,
       "badgeName": "Progress Seeker",
       "major": false
-    },
-    {
-      "name": "Andrew R.",
-      "totalVisits": 97,
-      "photoUrl": null,
-      "nextMilestone": 100,
-      "classesToGo": 3,
-      "badgeName": "Built Different",
-      "major": true
     }
   ]
 }
