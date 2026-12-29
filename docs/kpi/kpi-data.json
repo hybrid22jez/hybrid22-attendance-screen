@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-29",
-  "generatedAt": "2026-12-29T00:15:03.641Z",
+  "generatedAt": "2026-12-29T01:17:58.403Z",
   "goalDate": "2027-03-31",
   "plan": [
     {
@@ -38,20 +38,20 @@
   },
   "daysOfData": 36,
   "current": {
-    "total": 88,
-    "dd": 26,
+    "total": 89,
+    "dd": 27,
     "upfront": 11,
     "packs": 51,
     "eoy": 0,
-    "frozen": 41
+    "frozen": 40
   },
   "members": {
-    "now": 26,
+    "now": 27,
     "pending": 1,
     "goal": 300,
     "start": 192,
     "startDate": "2026-11-23",
-    "frozen": 41,
+    "frozen": 40,
     "frozenNoEnd": 24,
     "frozenOverdue": 0,
     "weekly": [
@@ -60,7 +60,7 @@
       195,
       185,
       136,
-      26
+      27
     ]
   },
   "mrr": null,
