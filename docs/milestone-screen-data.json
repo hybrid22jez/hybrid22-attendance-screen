@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "majorMilestones": [
     {
       "name": "Andrew R.",
@@ -121,6 +121,15 @@
       "classesToGo": 3,
       "badgeName": "The Unstoppable",
       "major": false
+    },
+    {
+      "name": "Sisi T.",
+      "totalVisits": 97,
+      "photoUrl": null,
+      "nextMilestone": 100,
+      "classesToGo": 3,
+      "badgeName": "Built Different",
+      "major": true
     }
   ]
 }
